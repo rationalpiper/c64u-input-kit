@@ -1,0 +1,28 @@
+# Build outputs
+*.prg
+*.d64
+*.d81
+*.o
+*.obj
+
+# Oscar64 intermediate files
+*.asm
+*.map
+*.lst
+
+# Output directories
+out/
+build/
+bin/
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
